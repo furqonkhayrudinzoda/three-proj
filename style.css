@@ -1,0 +1,225 @@
+@import url('https://fonts.googleapis.com/css2?family=Tiro+Bangla:ital@0;1&display=swap');
+* {
+margin: 0;
+font-family: "Tiro Bangla", serif;
+}
+.all{
+display: flex;
+justify-content: space-between;
+padding: 20px 30px;
+font-size: 18px;
+box-shadow: 0px 1px 7px gray; 
+}
+.box1{
+display: flex;
+width: 20%;
+justify-content: space-between;
+}
+.box span{
+font-weight: bolder;
+}
+.bb1{
+background-image: url(./surat.jpg);
+display: flex;
+justify-content: center;
+align-items: center;
+color: white;
+font-size: 30px;
+height: 90vh;
+background-position: center;
+}
+.bb1 span{
+background-color: rgba(0, 0, 0, 0.744);
+padding: 10px 10px;
+}
+.bb2{
+display: flex;
+align-items: end;
+height: 90px;
+font-size: 30px;
+border-bottom: 1px solid lightgray;
+width: 90%;
+margin: auto;
+margin-bottom: 30px;
+}
+.bb2 p{
+ margin-bottom: 20px;
+}
+.bb3{
+height: 60vh;
+width: 95%;
+margin: auto; 
+display: flex;
+flex-wrap: wrap;
+justify-content: space-between;
+color: white;
+font-size: 18px;
+}
+.bb3  p{
+background-color: black;
+width: 45%;
+padding: 8px 10px;
+text-align: center;
+}
+.bb3 .yoyo1{
+background-image: url(./house5\ \(1\).jpg);
+background-repeat: no-repeat;
+background-position: top;
+background-size: 100%;
+width: 24%;
+}
+.bb3 .yoyo2{
+background-image: url(./house2.jpg);
+background-repeat: no-repeat;
+background-position: top;
+background-size: 100%;
+width: 24%;
+}
+.bb3 .yoyo3{
+background-image: url(./house3\ \(1\).jpg);
+background-repeat: no-repeat;
+background-position: top;
+background-size: 100%;
+width: 24%;
+}
+.bb3 .yoyo4{
+background-image: url(./house4.jpg);
+background-repeat: no-repeat;
+background-position: top;
+background-size: 100%;
+width: 24%;
+}
+.bb3 .yoyo5{
+background-image: url(./house2.jpg);
+background-repeat: no-repeat;
+background-position: top;
+background-size: 100%;
+width: 24%;
+}
+.bb3 .yoyo6{
+background-image: url(./house5\ \(1\).jpg);
+background-repeat: no-repeat;
+background-position: top;
+background-size: 100%;
+width: 24%;
+}
+.bb3 .yoyo7{
+background-image: url(./house4.jpg);
+background-repeat: no-repeat;
+background-position: top;
+background-size: 100%;
+width: 24%;
+}
+.bb3 .yoyo8{
+background-image: url(./house3\ \(1\).jpg);
+background-repeat: no-repeat;
+background-position: top;
+background-size: 100%;
+width: 24%;
+}
+.madina{
+font-size: 30px;
+border-bottom: 1px solid lightgray;
+padding-bottom: 20px;
+width: 95%;
+margin: auto;
+padding-top: 60px;
+margin-bottom: 20px;
+}
+.wer{
+width: 95%;
+margin: auto;
+font-size: 18px;
+margin-bottom: 40px;
+}
+.bb4{
+width: 95%;
+margin: auto;
+display: flex;
+justify-content: space-between;
+margin-bottom: 40px;
+}
+.bb4 .ff{
+width: 24%;
+}
+.bb4 img{
+width: 100%;
+margin-bottom: 10px;
+}
+.bb4 h3{
+color: gray;
+margin: 20px 0;
+}
+.bb4 p{
+font-size: 18px;
+margin-bottom: 20px;
+}
+.bb4 button{
+width: 100%;
+border: 0;
+padding: 10px 0;
+font-size: 18px;
+}
+.knopka:hover{
+background-color: rgb(214, 211, 211);
+}
+.mutriba{
+width: 95%;
+margin: auto;
+font-size: 18px;
+margin-bottom: 20px;
+}
+.gap{
+width: 95%;
+margin: auto;
+}
+input{
+width: 98%;
+font-size: 15px;
+padding: 10px;
+margin-bottom: 20px;
+border-color: lightgray;
+outline: 0;
+border-style: solid;
+border-width: 1px;
+}
+.gapi1{
+background-color: black;
+color: white;
+padding: 10px 0px;
+display: block;
+width: 10%;
+margin: 20px 35px;
+}
+a{
+color: white;
+margin-left: 5px;
+
+}
+.gapi2{
+display: block;
+width: 95%;
+margin: auto;
+margin-bottom: 10px;
+}
+.gapi3{
+background-color: black;
+color: white;
+text-align: center;
+padding: 30px 0;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
